@@ -12,6 +12,8 @@ permalink: /students/
 
 ## Alumni(毕业生):
 
+- Yang Liu（刘洋）-西安电子科技大学 副教授：2020.3-2022.12
+- Ruidong Han（韩瑞冬）：毕业：2024.6
 - Yilong Yang（杨易龙）-西安电子科技大学 助理研究员：2021.09-2024.09
 - Xinjing Liu（刘心晶）：2022.3-2026.6
 
